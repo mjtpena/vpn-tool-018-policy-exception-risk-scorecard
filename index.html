@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Quantify risk and compensating controls for policy exceptions." />
+  <title>Policy Exception Risk Scorecard</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Compliance</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "Policy Exception Risk Scorecard", "description": "Quantify risk and compensating controls for policy exceptions.", "category": "Compliance", "type": "scorecard", "criteria": [{"name": "Policy Exception Risk impact fit", "weight": 5}, {"name": "Policy and control alignment", "weight": 4}, {"name": "Evidence traceability", "weight": 4}, {"name": "Approval and accountability chain", "weight": 3}, {"name": "Exception handling rigor", "weight": 3}, {"name": "Documentation completeness", "weight": 4}]};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
